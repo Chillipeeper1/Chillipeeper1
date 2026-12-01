@@ -1,5 +1,3 @@
-<img src="PAGINA8.png" alt="Descripción de mi imagen" width="700px">
-
 ## Hello, world! 🍓
 
 <img align="right" src="maga.svg" alt="Ilustración" width="300px">
